@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: raven-corporate-monitor
+Version: 1.0.0
+Summary: Corporate monitoring engine for trademark and legal notice changes
+Author: Genesis OSINT Team
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: genesis-core>=1.0.0
+Requires-Dist: fastapi>=0.100.0
+Requires-Dist: uvicorn>=0.22.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+
+# raven-corporate-monitor
+
+corporate monitoring engine watching trademark and BODACC filings.
+
+## install
+
+```bash
+pip install -e .
+```
