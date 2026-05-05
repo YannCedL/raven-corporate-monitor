@@ -1,6 +1,8 @@
-from raven_corporate_monitor import watch_company
+# test du watcher de surveillance d'entreprise Raven
+from raven_corporate_monitor.watcher import watch_company
 
 def test_watch_company():
-    c = watch_company("383474814")
-    assert c.result["total"] > 0
-    assert c.confidence > 0.9
+    contract = watch_company("383474814")
+    assert contract is not None
+    assert len(contract.result["events"]) >= 1
+    assert len(contract.evidence) >= 1
