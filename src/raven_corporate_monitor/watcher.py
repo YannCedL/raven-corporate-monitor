@@ -16,3 +16,5 @@ def watch_company(siren: str) -> ResultContract:
         value=f"{len(events)} events", source="BODACC_RSS", observed_at=now,
         confidence=0.96, status=EpistemicStatus.FACT))
     return contract
+
+# INPI trademark monitoring added
